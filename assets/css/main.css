@@ -218,3 +218,15 @@ body.directions-open { overflow: hidden; }
   .section-with-image { grid-template-columns: minmax(0, 68ch) minmax(0, 1fr); gap: 2rem; align-items: center; }
   .section-copy > :last-child { margin-bottom: 0; }
 }
+
+/* Contact blocks from the updated page drafts. */
+.footer-person + .footer-person { margin-top: 1.4rem; }
+.footer-person h3 { margin: 1.2rem 0 .5rem 1.85em; color: #d9e6f0; font-size: 1rem; font-weight: 400; }
+.footer-person h3 span { white-space: normal; }
+.footer-contact { min-width: 0; }
+.contact-row a, .contact-row span { overflow-wrap: anywhere; }
+.home-grid .home-photo { width: 100%; border-radius: 0; box-shadow: none; margin-bottom: 0; }
+@media (min-width: 900px) {
+  .home-aside { height: 100%; grid-template-rows: auto 1fr; }
+  .home-aside .map-embed iframe { height: 100%; min-height: 300px; }
+}

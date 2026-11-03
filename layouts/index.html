@@ -3,13 +3,13 @@
   <div class="wrap home-grid">
     <article class="prose">
       {{ .Content }}
+      <img class="home-photo" src="{{ "images/about-us/vintage-diver.jpg" | relURL }}" alt="Scuba diver underwater wearing vintage diving equipment" width="1280" height="643" loading="lazy" decoding="async">
     </article>
     <aside class="home-aside">
       <div class="info-card">
         <h2>Visit Us</h2>
         <p>{{ .Site.Params.addressLine }}<br>{{ .Site.Params.addressCity }}</p>
         <p class="info-hours"><strong>Hours:</strong><br>{{ .Site.Params.hours }}</p>
-        <p><a class="btn" href="tel:{{ .Site.Params.phoneHref }}">Call {{ .Site.Params.phone }}</a></p>
         <p><a class="btn" id="directions-open" href="{{ "Kona-Hydrostatic-Testing-Flyer.pdf" | relURL }}" target="_blank" rel="noopener" aria-haspopup="dialog">Printable Directions</a></p>
       </div>
       <div class="map-embed">

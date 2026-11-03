@@ -35,7 +35,7 @@ stamp.
 
 Scuba cylinders are made out of either aluminum or steel. The valves are made
 out of chrome-plated brass. Whenever you have two dissimilar metals in a
-saltwater environment, electrolysis can occur, which can result the two metals becoming chemically welded together. At that point the valve will not come out
+saltwater environment, electrolysis can occur, which can result in the two metals becoming chemically welded together. At that point the valve will not come out
 when it needs to without damaging the cylinder. For this reason it is a good
 idea to remove the valve at least once a year, replace the o-rings and
 re-lubricate the threads. The burst disk should be replaced at least every five
