@@ -10,14 +10,14 @@ pageImages:
     caption: "If your propane cylinder looks like this… you may want to reconsider having it inspected. It won't pass."
 ---
 
-Kona Hydrostatic Testing now does **propane cylinder inspections**. It is an
+Kona Hydrostatic Testing now offers external visual inspection of **propane cylinders**. It is an
 external visual inspection. If the propane cylinder passes, it is good for **5
 more years** if you take care of the cylinder. The inspection takes about **10
 minutes**.
 
 If the cylinder does not pass at the initial inspection, I will explain to you
 what you need to do to get it to pass (remove rust, repaint, etc.). **There is
-no charge for the propane inspection if it will not pass.** Reasons for not
+no charge for the propane inspection if it does not pass.** Reasons for not
 passing may include excessive rust, dents, improper valves or leaks.
 
 Cylinders are subject to recertification (also known as requalification) twelve
@@ -27,7 +27,7 @@ in January of 2020 — meaning if you take your bottle to the propane company in
 April of 2020 to be refilled, it would have to be requalified before it could be
 filled.
 
-Think of cylinder recertification as an inspection similar to that of your car.
+Think of cylinder recertification as an inspection similar to that for your car.
 A vehicle has to be inspected annually so that it may continue to operate safely
 on the road. Similarly, an LP gas cylinder must be inspected so that it may
 continue to operate safely in LP gas service.

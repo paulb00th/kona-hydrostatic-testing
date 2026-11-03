@@ -14,13 +14,13 @@ pageImages:
 During a visual inspection a scuba cylinder is inspected on the inside and
 outside to standards set by the **Compressed Gas Association (CGA)** as well as
 standards set by **The Professional Cylinder Inspectors (PCI/PSI**, formerly
-PSI). The cylinders are inspected for bulges, dents, rust, other corrosion and
-other forms of damage that can weaken the scuba cylinder and make it unsafe to
+PSI). Cylinders are inspected for bulges, dents, rust, other forms of corrosion and
+additional types of damage that can weaken the scuba cylinder and make it unsafe to
 be used. The threads and neck of the cylinder are also inspected for corrosion
 and cracks to ensure that the cylinder is safe to fill.
 
 In addition, **6351 aluminum cylinders** made by Luxfer and Walter Kidde are
-required to have an additional test known as a **Visual Eddy test**. These
+required to have an additional assessment known as a **Visual Eddy test**. These
 cylinders were made of a different grade of aluminum than the newer cylinders
 and are susceptible to Sustained Load Cracks.
 
@@ -35,8 +35,7 @@ stamp.
 
 Scuba cylinders are made out of either aluminum or steel. The valves are made
 out of chrome-plated brass. Whenever you have two dissimilar metals in a
-saltwater environment, electrolysis can occur and the two metals will try to
-become chemically welded together. At that point the valve will not come out
+saltwater environment, electrolysis can occur, which can result the two metals becoming chemically welded together. At that point the valve will not come out
 when it needs to without damaging the cylinder. For this reason it is a good
 idea to remove the valve at least once a year, replace the o-rings and
 re-lubricate the threads. The burst disk should be replaced at least every five
@@ -66,9 +65,8 @@ or **"whipped"**. Tumbling a cylinder involves putting an abrasive medium (such
 as ceramic chips) into the cylinder and having it rotate for a number of hours
 to help remove the corrosion so that it can be inspected properly. Whipping a
 cylinder, while it sounds worse, is a less severe cleaning method used on
-cylinders that only have minor corrosion: a special abrasive nylon whip is
-attached to a drill and the inside of the cylinder is cleaned of any minor
-corrosion.
+cylinders that only have minor corrosion: a special abrasive nylon whip being
+attached to a drill to clean the inside of the cylinder.
 
 Many people never, or rarely, rinse their scuba cylinders. This allows saltwater
 to sit at the top of the cylinder between the valve and cylinder and cause
@@ -80,4 +78,4 @@ reinstalled. Burst disks should be replaced at the time of the hydrostatic test.
 The valve seat will have to be replaced occasionally to ensure proper operation.
 
 Proper cleaning and maintenance will help a cylinder last a long, long time. My
-oldest scuba cylinder is a steel cylinder manufactured in **1953**.
+oldest steel scuba cylinder was manufactured back in **1953**.

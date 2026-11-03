@@ -4,6 +4,8 @@ heroImage: "images/about-us/banner-hero.jpg"
 description: "PSI/PCI cylinder inspector classes and PADI scuba instruction in Kona, Hawaii — from Visual Cylinder Inspector to Open Water and Divemaster."
 ---
 
+## We offer PSI/PCI visual cylinder inspection classes and SCUBA classes
+
 ## PSI/PCI Classes
 
 **VCI — Visual Cylinder Inspector:** a six-hour class to learn how to properly
@@ -36,12 +38,8 @@ you up at the airport.
 
 ## Scuba Classes
 
-Kona Hydrostatic Testing offers a variety of scuba classes. I am a **PADI scuba
-instructor** and have been teaching scuba classes for **30+ years**. I teach
-everything from Open Water Diver to PADI Divemaster.
+Kona Hydrostatic Testing offers a variety of scuba classes, from Open Water Diver to PADI Divemaster, and has an excellent PADI Instructor on staff. Call for availability and pricing.
 
-I charge **$100 per person, per day**. A typical Open Water scuba class takes
-three days. I also teach the **PADI First Responder** class (basic first aid)
-and a **Vintage Scuba Diver** class.
+You might also be interested in our **Vintage Scuba Diver** class, taught by Tim Ewing.  Email Tim for full details of this fascinating course that lets you step back into scuba diving history, time2dive@hawaii.rr.com
 
 {{< /text-image >}}
