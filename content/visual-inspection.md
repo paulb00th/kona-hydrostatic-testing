@@ -19,15 +19,15 @@ additional types of damage that can weaken the scuba cylinder and make it unsafe
 be used. The threads and neck of the cylinder are also inspected for corrosion
 and cracks to ensure that the cylinder is safe to fill.
 
-In addition, **6351 aluminum cylinders** made by Luxfer and Walter Kidde are
-required to have an additional assessment known as a **Visual Eddy test**. These
+In addition, **[6351 aluminum cylinders]({{< relref "6351-aluminum-cylinders.md" >}})** made by Luxfer and Walter Kidde are
+required to have an additional assessment known as a **[Visual Eddy test]({{< relref "visual-eddy-test.md" >}})**. These
 cylinders were made of a different grade of aluminum than the newer cylinders
 and are susceptible to Sustained Load Cracks.
 
 <div class="callout">
 
 A scuba cylinder that has neck cracks may fail violently when being filled and
-kill the fill station operator. A cylinder that has had a Visual Eddy test done
+kill the fill station operator. A cylinder that has had a [Visual Eddy test]({{< relref "visual-eddy-test.md" >}}) done
 during a hydrostatic test will have **VE** stamped next to the hydrostatic test
 stamp.
 
@@ -48,7 +48,7 @@ visual inspection.
 
 SCUBA cylinders, as well as other cylinders (oxygen, fire extinguishers and some
 SCBAs), generally will last a lifetime as long as they are taken care of. With
-the exception of the older 6351 aluminum cylinders — which may have a birth
+the exception of the older [6351 aluminum cylinders]({{< relref "6351-aluminum-cylinders.md" >}}) — which may have a birth
 defect — most other cylinders do not die a natural death… they generally die
 from negligent homicide… they are **murdered**.
 
@@ -79,3 +79,5 @@ The valve seat will have to be replaced occasionally to ensure proper operation.
 
 Proper cleaning and maintenance will help a cylinder last a long, long time. My
 oldest steel scuba cylinder was manufactured back in **1953**.
+
+[What to look for when buying used scuba cylinders.]({{< relref "used-cylinder-guide.md" >}})

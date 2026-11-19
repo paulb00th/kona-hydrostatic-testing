@@ -40,6 +40,4 @@ you up at the airport.
 
 Kona Hydrostatic Testing offers a variety of scuba classes, from Open Water Diver to PADI Divemaster, and has an excellent PADI Instructor on staff. Call for availability and pricing.
 
-You might also be interested in our **Vintage Scuba Diver** class, taught by Tim Ewing.  Email Tim for full details of this fascinating course that lets you step back into scuba diving history, [time2dive@hawaii.rr.com](mailto:time2dive@hawaii.rr.com)
-
 {{< /text-image >}}

@@ -16,7 +16,7 @@ disableKinds = ["taxonomy", "term"]
   email = "John@DiveMoore.com"
   addressLine = "82-5931 Wakida Dr."
   addressCity = "Captain Cook, HI 96704"
-  hours = "Thursday–Saturday, 8am–5pm (other days by appointment)"
+  hours = "Thursday 8am-5pm (other days by appointment)"
   facebook = "https://www.facebook.com/Kona-Hydrostatic-Testing-652240884880794/"
   mapQuery = "82-5931 Wakida Dr., Captain Cook, Hawaii 96704"
   description = "DOT-authorized hydrostatic testing and visual inspection of SCUBA, O2, fire extinguisher, SCBA, paintball and propane cylinders in Kailua-Kona, Hawaii."
@@ -26,12 +26,13 @@ disableKinds = ["taxonomy", "term"]
   role = "Founder and Director"
   phone = "(808) 987-1750"
   phoneHref = "+18089871750"
-  email = "time2dive@hawaii.rr.com"
+  email = "time2dive3@gmail.com"
   addressLine = "77-6518 Sea View Circle"
   addressCity = "Kailua-Kona, HI 96740"
 
 [[params.contacts]]
   name = "John Moore"
+  role = "Partner"
   phone = "(385)246-3483"
   phoneHref = "+13852463483"
   email = "John@DiveMoore.com"

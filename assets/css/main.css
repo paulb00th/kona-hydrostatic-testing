@@ -215,7 +215,7 @@ body.directions-open { overflow: hidden; }
 .section-image { margin: 0; }
 .prose .section-image img { margin: 0 auto; }
 @media (min-width: 1000px) {
-  .section-with-image { grid-template-columns: minmax(0, 68ch) minmax(0, 1fr); gap: 2rem; align-items: center; }
+  .section-with-image { grid-template-columns: minmax(0, 68ch) minmax(0, 1fr); gap: 2rem; align-items: start; }
   .section-copy > :last-child { margin-bottom: 0; }
 }
 
