@@ -7,22 +7,22 @@ description: "Pricing for hydrostatic testing, visual inspections, Visual Eddy t
 <table class="price-table">
   <caption>Hydrostatic Testing</caption>
   <tbody>
-    <tr><th scope="row">Cylinders without valves</th><td class="price">$35</td></tr>
-    <tr><th scope="row">Cylinders without valves, with Visual Eddy</th><td class="price">$40</td></tr>
+    <tr><th scope="row">Cylinders without valves</th><td class="price">$40</td></tr>
+    <tr><th scope="row">Cylinders without valves, with Visual Eddy</th><td class="price">$45</td></tr>
     <tr><th scope="row">Cylinders with valves <span class="note">(includes new o-rings, burst disc and visual inspection)</span></th><td class="price">$50</td></tr>
     <tr><th scope="row">Cylinders with valves, with Visual Eddy test <span class="note">(includes new o-rings, burst disc and visual inspection)</span></th><td class="price">$55</td></tr>
-    <tr><th scope="row">Failed hydrostatic test</th><td class="price">$35</td></tr>
+    <tr><th scope="row">Failed hydrostatic test</th><td class="price">$40</td></tr>
     <tr><th scope="row">Failed Visual Eddy as part of hydro</th><td class="price">$15</td></tr>
     <tr><th scope="row">Visual Eddy test <span class="note">(only for shops that do not have a Visual Eddy tester)</span></th><td class="price">$7.50</td></tr>
-    <tr><th scope="row">Oxygen cylinders</th><td class="price">$35</td></tr>
+    <tr><th scope="row">Oxygen cylinders</th><td class="price">$40</td></tr>
   </tbody>
 </table>
 
 <table class="price-table">
   <caption>Visual Inspections</caption>
   <tbody>
-    <tr><th scope="row">Visual inspection</th><td class="price">$10</td></tr>
-    <tr><th scope="row">Visual inspection with Visual Eddy test</th><td class="price">$15</td></tr>
+    <tr><th scope="row">Visual inspection</th><td class="price">$15</td></tr>
+    <tr><th scope="row">Visual inspection with Visual Eddy test</th><td class="price">$20</td></tr>
   </tbody>
 </table>
 
