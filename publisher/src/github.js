@@ -3,7 +3,7 @@ import { createPrivateKey } from 'node:crypto';
 import { HttpError, PRICE_PATH, validatePrices, validateSubmission } from './prices.js';
 let cached;
 export class GitHub {
-  constructor(env, transport = fetch) { this.env = env; this.transport = transport; }
+  constructor(env, transport = (...args) => fetch(...args)) { this.env = env; this.transport = transport; }
   async token() {
     const e = this.env;
     const cacheKey = `${e.GITHUB_APP_ID}:${e.GITHUB_INSTALLATION_ID}:${e.GITHUB_OWNER}:${e.GITHUB_REPO}`;

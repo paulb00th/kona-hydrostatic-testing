@@ -147,3 +147,14 @@ test('a race after the preflight read is rejected by GitHub SHA validation', asy
   git.read = async () => ({ prices, sha }); git.token = async () => 'test-token';
   await assert.rejects(git.publish({ sha, prices: { ...prices, visual: 1750 } }, user.email), { status: 409 });
 });
+
+test('default GitHub transport calls fetch without binding it to the client', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async function () {
+    assert.ok(this === undefined || this === globalThis, 'Worker fetch requires the global receiver');
+    return Response.json({ ok: true });
+  };
+  try {
+    assert.deepEqual(await new GitHub(env).request('/test', {}, 'test-token'), { ok: true });
+  } finally { globalThis.fetch = originalFetch; }
+});
