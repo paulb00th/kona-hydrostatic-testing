@@ -45,3 +45,11 @@ Once Tim has access to the domain's DNS for `kona-hydrostatic-testing.com`:
 All page text lives in `content/*.md`. Business details (phone, email, address,
 hours, Facebook, map) are defined once in `hugo.toml` under `[params]` and reused
 across the footer and home page.
+
+## Browser price editor
+
+Prices are stored as integer US cents in `data/prices.json` and rendered by the
+`price` shortcode. The private editor and Cloudflare publishing service are in
+[`publisher/`](publisher/README.md). See that guide for Google login, GitHub App,
+Cloudflare setup and verification. Account credentials are configured separately;
+adding these source files alone does not activate the editor.

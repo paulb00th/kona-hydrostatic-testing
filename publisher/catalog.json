@@ -1,0 +1,152 @@
+[
+  {
+    "id": "hydro-without-valve",
+    "section": "Hydrostatic Testing",
+    "label": "Cylinders without valves",
+    "qualifier": ""
+  },
+  {
+    "id": "hydro-without-valve-eddy",
+    "section": "Hydrostatic Testing",
+    "label": "Cylinders without valves, with Visual Eddy",
+    "qualifier": ""
+  },
+  {
+    "id": "hydro-with-valve",
+    "section": "Hydrostatic Testing",
+    "label": "Cylinders with valves (includes new o-rings, burst disc and visual inspection)",
+    "qualifier": ""
+  },
+  {
+    "id": "hydro-with-valve-eddy",
+    "section": "Hydrostatic Testing",
+    "label": "Cylinders with valves, with Visual Eddy test (includes new o-rings, burst disc and visual inspection)",
+    "qualifier": ""
+  },
+  {
+    "id": "hydro-failed",
+    "section": "Hydrostatic Testing",
+    "label": "Failed hydrostatic test",
+    "qualifier": ""
+  },
+  {
+    "id": "hydro-eddy-failed",
+    "section": "Hydrostatic Testing",
+    "label": "Failed Visual Eddy as part of hydro",
+    "qualifier": ""
+  },
+  {
+    "id": "eddy-only",
+    "section": "Hydrostatic Testing",
+    "label": "Visual Eddy test (only for shops that do not have a Visual Eddy tester)",
+    "qualifier": ""
+  },
+  {
+    "id": "oxygen-hydro",
+    "section": "Hydrostatic Testing",
+    "label": "Oxygen cylinders",
+    "qualifier": ""
+  },
+  {
+    "id": "visual",
+    "section": "Visual Inspections",
+    "label": "Visual inspection",
+    "qualifier": ""
+  },
+  {
+    "id": "visual-eddy",
+    "section": "Visual Inspections",
+    "label": "Visual inspection with Visual Eddy test",
+    "qualifier": ""
+  },
+  {
+    "id": "tumbling",
+    "section": "Cylinder Cleaning",
+    "label": "Cylinder tumbling (starts at)",
+    "qualifier": ""
+  },
+  {
+    "id": "light-cleaning",
+    "section": "Cylinder Cleaning",
+    "label": "Whip and/or brush, light cleaning (starts at)",
+    "qualifier": ""
+  },
+  {
+    "id": "propane",
+    "section": "Propane",
+    "label": "Propane cylinder inspection",
+    "qualifier": ""
+  },
+  {
+    "id": "regulator",
+    "section": "Regulator and Valve Repairs",
+    "label": "Regulator service",
+    "qualifier": "Approximate, per stage"
+  },
+  {
+    "id": "valve",
+    "section": "Regulator and Valve Repairs",
+    "label": "Valve service (includes the recommended service parts; valve stems, handles and springs are an additional charge)",
+    "qualifier": ""
+  },
+  {
+    "id": "shop",
+    "section": "Regulator and Valve Repairs",
+    "label": "General shop time",
+    "qualifier": "Per hour"
+  },
+  {
+    "id": "class-vci",
+    "section": "Class Pricing",
+    "label": "VCI class",
+    "qualifier": ""
+  },
+  {
+    "id": "class-refresher",
+    "section": "Class Pricing",
+    "label": "VCI six-hour refresher (for PSI-certified inspectors)",
+    "qualifier": ""
+  },
+  {
+    "id": "class-update",
+    "section": "Class Pricing",
+    "label": "VCI two-hour update (for current PSI-certified inspectors)",
+    "qualifier": ""
+  },
+  {
+    "id": "class-valve",
+    "section": "Class Pricing",
+    "label": "Valve Repair Technician",
+    "qualifier": ""
+  },
+  {
+    "id": "class-eddy",
+    "section": "Class Pricing",
+    "label": "Eddy Current Tester",
+    "qualifier": ""
+  },
+  {
+    "id": "class-oxygen",
+    "section": "Class Pricing",
+    "label": "Oxygen Cylinder Cleaning Technician",
+    "qualifier": ""
+  },
+  {
+    "id": "regulator-labor",
+    "section": "Regulator explanation",
+    "label": "Regulator labor per stage",
+    "qualifier": "The three-stage labor total updates automatically."
+  },
+  {
+    "id": "regulator-parts-low",
+    "section": "Regulator explanation",
+    "label": "Typical regulator parts \u2014 minimum",
+    "qualifier": ""
+  },
+  {
+    "id": "regulator-parts-high",
+    "section": "Regulator explanation",
+    "label": "Typical regulator parts \u2014 maximum",
+    "qualifier": ""
+  }
+]

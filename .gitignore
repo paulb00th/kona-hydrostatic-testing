@@ -6,3 +6,14 @@
 
 # Local Claude settings
 /.claude/settings.local.json
+
+# Price publisher dependencies, local credentials and build output
+/publisher/node_modules/
+/publisher/.wrangler/
+/publisher/.build/
+/publisher/.dev.vars*
+/publisher/.env*
+*.pem
+
+/publisher/test-results/
+/publisher/playwright-report/

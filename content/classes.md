@@ -14,12 +14,12 @@ do visual inspections on high-pressure cylinders.
 <table class="price-table">
   <caption>Class Pricing</caption>
   <tbody>
-    <tr><th scope="row">VCI class</th><td class="price">$275</td></tr>
-    <tr><th scope="row">VCI six-hour refresher <span class="note">(for PSI-certified inspectors)</span></th><td class="price">$175</td></tr>
-    <tr><th scope="row">VCI two-hour update <span class="note">(for current PSI-certified inspectors)</span></th><td class="price">$95</td></tr>
-    <tr><th scope="row">Valve Repair Technician</th><td class="price">$150</td></tr>
-    <tr><th scope="row">Eddy Current Tester</th><td class="price">$150</td></tr>
-    <tr><th scope="row">Oxygen Cylinder Cleaning Technician</th><td class="price">$150</td></tr>
+    <tr><th scope="row">VCI class</th><td class="price">{{< price "class-vci" >}}</td></tr>
+    <tr><th scope="row">VCI six-hour refresher <span class="note">(for PSI-certified inspectors)</span></th><td class="price">{{< price "class-refresher" >}}</td></tr>
+    <tr><th scope="row">VCI two-hour update <span class="note">(for current PSI-certified inspectors)</span></th><td class="price">{{< price "class-update" >}}</td></tr>
+    <tr><th scope="row">Valve Repair Technician</th><td class="price">{{< price "class-valve" >}}</td></tr>
+    <tr><th scope="row">Eddy Current Tester</th><td class="price">{{< price "class-eddy" >}}</td></tr>
+    <tr><th scope="row">Oxygen Cylinder Cleaning Technician</th><td class="price">{{< price "class-oxygen" >}}</td></tr>
   </tbody>
 </table>
 

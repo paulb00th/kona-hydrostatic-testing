@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price editor · Kona Hydrostatic Testing</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/editor.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><p class="brand">Kona Hydrostatic Testing</p><span>Price editor</span></div></header>
+<main>
+  <h1>Update prices</h1>
+  <p>Change an amount, review your changes, then publish them to the website.</p>
+  <p id="status" role="status" aria-live="polite">Checking sign-in…</p>
+  <section id="login" hidden class="card">
+    <h2>Sign in to edit</h2><p>Use your approved Google account. Only authorised editors can publish changes.</p>
+    <a class="button" href="/auth/login">Continue with Google</a>
+  </section>
+  <section id="account" hidden><p>Signed in as <strong id="email"></strong> <button id="logout" class="text-button" type="button">Sign out</button></p></section>
+  <form id="editor" hidden>
+    <fieldset id="fields"><legend class="sr-only">Existing prices in US dollars</legend><div id="groups"></div></fieldset>
+    <div class="actions"><button id="review" type="submit">Review changes</button><button id="reload" type="button" class="secondary">Reload saved prices</button><span id="count">No changes</span></div>
+  </form>
+  <section id="confirmation" hidden class="card" aria-labelledby="review-title" tabindex="-1">
+    <h2 id="review-title">Review your changes</h2>
+    <p>These are the changes that will be published. All amounts are in US dollars.</p>
+    <ul id="changes"></ul>
+    <div class="actions"><button id="publish" type="button">Publish prices</button><button id="back" type="button" class="secondary">Back to editing</button></div>
+  </section>
+  <section id="progress" hidden class="card" tabindex="-1"><h2>Publishing status</h2><p id="deployment" role="status" aria-live="polite"></p><button id="check" type="button" class="secondary">Check publishing status</button></section>
+  <p class="footnote">Item names, descriptions and sections are fixed. Prices take effect after the website finishes publishing.</p>
+  <p><a href="https://kona-hydrostatic-testing.com/pricing/" target="_blank" rel="noopener">View the website’s pricing page ↗</a></p>
+  <noscript><p>This editor needs JavaScript enabled in your browser.</p></noscript>
+</main>
+</body>
+</html>

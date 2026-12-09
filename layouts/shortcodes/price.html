@@ -1,0 +1,13 @@
+{{- $id := .Get 0 -}}
+{{- $cents := index site.Data.prices $id -}}
+{{- if not (isset site.Data.prices $id) -}}
+  {{- errorf "Missing price: %s" $id -}}
+{{- end -}}
+{{- $multiplier := 1 -}}
+{{- with .Get 1 -}}{{- $multiplier = int . -}}{{- end -}}
+{{- $value := mul (int $cents) $multiplier -}}
+{{- if eq (mod $value 100) 0 -}}
+  {{- printf "$%d" (div $value 100) -}}
+{{- else -}}
+  {{- printf "$%.2f" (div (float $value) 100) -}}
+{{- end -}}

@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kona-price-publisher",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-09",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "APP_ORIGIN": "https://kona-price-publisher.paulbooth.workers.dev",
+    "GOOGLE_CLIENT_ID": "98217708100-1mvfjmqoeh4fnvjp3kufg3v7dqkocl04.apps.googleusercontent.com",
+    "ALLOWED_EMAILS": "time2dive3@gmail.com,paulbooth@gmail.com",
+    "GITHUB_APP_ID": "6135745",
+    "GITHUB_INSTALLATION_ID": "190911859",
+    "GITHUB_OWNER": "paulb00th",
+    "GITHUB_REPO": "kona-hydrostatic-testing",
+    "GITHUB_BRANCH": "main"
+  }
+}
