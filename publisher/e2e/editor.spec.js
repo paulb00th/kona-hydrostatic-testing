@@ -75,3 +75,25 @@ test('desktop editor screenshot', async ({ page }) => {
   await setup(page); await expect(page.locator('#price-visual')).toBeVisible();
   await page.screenshot({ path: 'test-results/editor-desktop.png', fullPage: true });
 });
+
+test('manual status checks show feedback while awaiting the response', async ({ page }) => {
+  await setup(page);
+  let checks = 0, release;
+  await page.route('https://editor.test/api/status?*', async route => {
+    checks++;
+    if (checks > 1) await new Promise(resolve => { release = resolve; });
+    await route.fulfill({ contentType: 'application/json', body: JSON.stringify({ state: checks === 1 ? 'pending' : 'published' }) });
+  });
+  await page.locator('#price-visual').fill('15.01');
+  await page.getByRole('button', { name: 'Review changes' }).click();
+  await page.getByRole('button', { name: 'Publish prices' }).click();
+  await expect(page.locator('#deployment')).toContainText('Last checked at');
+  await page.locator('#check').click();
+  await expect(page.locator('#check')).toHaveText('Checking…');
+  await expect(page.locator('#check')).toBeDisabled();
+  await expect(page.locator('#deployment')).toContainText('Checking the website');
+  await expect.poll(() => !!release).toBe(true);
+  release();
+  await expect(page.locator('#deployment')).toContainText('Published successfully');
+  await expect(page.locator('#check')).toBeHidden();
+});

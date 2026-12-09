@@ -72,17 +72,19 @@
   });
   async function checkDeployment(commit) {
     clearTimeout(timer); $('progress').hidden = false; $('check').disabled = true;
+    $('check').textContent = 'Checking…'; $('deployment').textContent = 'Checking the website’s publishing status…';
     try {
       var result = await api('/api/status?commit=' + encodeURIComponent(commit));
       if (result.state === 'published') { $('deployment').textContent = 'Published successfully. The website has been updated.'; remember(null); $('check').hidden = true; }
       else if (result.state === 'failed') { $('deployment').textContent = 'Prices were saved, but this website deployment did not finish successfully (' + result.conclusion + '). Contact Paul to check the deployment. Do not submit the prices again.'; $('check').hidden = false; }
       else {
         $('deployment').textContent = polls < 120 ? 'Prices are saved. Waiting for the website to finish publishing…' : 'Prices are saved, but publishing is taking longer than expected. Check again later or contact Paul.';
+        $('deployment').textContent += ' Last checked at ' + new Date().toLocaleTimeString() + '.';
         $('check').hidden = false;
         if (polls++ < 120) timer = setTimeout(function () { checkDeployment(commit); }, 5000);
       }
     } catch (error) { $('deployment').textContent = 'Prices were saved. Publishing status is unavailable: ' + error.message; }
-    $('check').disabled = false; $('check').onclick = function () { polls = 0; checkDeployment(commit); };
+    $('check').textContent = 'Check publishing status'; $('check').disabled = false; $('check').onclick = function () { polls = 0; checkDeployment(commit); };
   }
   $('publish').addEventListener('click', async function () {
     if (busy) return; busy = true; $('publish').disabled = true; $('back').disabled = true; $('logout').disabled = true;
