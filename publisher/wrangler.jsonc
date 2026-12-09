@@ -17,7 +17,7 @@
   "vars": {
     "APP_ORIGIN": "https://kona-price-publisher.paulbooth.workers.dev",
     "GOOGLE_CLIENT_ID": "98217708100-1mvfjmqoeh4fnvjp3kufg3v7dqkocl04.apps.googleusercontent.com",
-    "ALLOWED_EMAILS": "time2dive3@gmail.com,paulbooth@gmail.com",
+    "ALLOWED_EMAILS": "time2dive3@gmail.com,paulbooth@gmail.com,nick@rth.org.uk",
     "GITHUB_APP_ID": "6135745",
     "GITHUB_INSTALLATION_ID": "190911859",
     "GITHUB_OWNER": "paulb00th",
