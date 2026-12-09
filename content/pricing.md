@@ -42,7 +42,7 @@ description: "Pricing for hydrostatic testing, visual inspections, Visual Eddy t
 </table>
 
 <table class="price-table">
-  <caption>Repairs</caption>
+  <caption>Regulator and Valve Repairs</caption>
   <tbody>
     <tr><th scope="row">Regulator service <span class="note">($20 per stage plus parts). A normal regulator has one first stage and two second stages, so the labor would be $60. Parts generally run between $40 and $65.</span></th><td class="price">~ $33<br>/stage</td></tr>
     <tr><th scope="row">Valve service <span class="note">(includes the recommended service parts; valve stems, handles and springs are an additional charge)</span></th><td class="price">$35</td></tr>
