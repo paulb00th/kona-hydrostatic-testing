@@ -21,7 +21,7 @@
   "class-valve": 15000,
   "class-eddy": 15000,
   "class-oxygen": 15000,
-  "regulator-labor": 2000,
-  "regulator-parts-low": 4000,
-  "regulator-parts-high": 6500
+  "regulator-labor": 3300,
+  "regulator-parts-low": 6000,
+  "regulator-parts-high": 10000
 }
