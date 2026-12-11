@@ -45,7 +45,7 @@ description: "Pricing for hydrostatic testing, visual inspections, Visual Eddy t
   <caption>Regulator and Valve Repairs</caption>
   <tbody>
     <tr><th scope="row">Regulator Service <span class="note">({{< price "regulator-labor" >}} per stage plus parts). A normal regulator has one first stage and two second stages, so labor would be {{< price "regulator-labor" "3" >}}. Parts generally run between {{< price "regulator-parts-low" >}} and {{< price "regulator-parts-high" >}}.</span></th><td class="price">~ {{< price "regulator" >}}<br>/stage</td></tr>
-    <tr><th scope="row">Valve service <span class="note">(includes the recommended service parts; valve stems, handles and springs are an additional charge)</span></th><td class="price">{{< price "valve" >}}</td></tr>
+    <tr><th scope="row">Valve service <span class="note">includes the recommended service parts. (Valve stems, handles and springs are an additional charge)</span></th><td class="price">{{< price "valve" >}}</td></tr>
     <tr><th scope="row">General shop time</th><td class="price">{{< price "shop" >}}<br>/hour</td></tr>
   </tbody>
 </table>
